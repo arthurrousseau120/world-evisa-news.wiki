@@ -45,10 +45,17 @@ With its rich history, culture, and adventure, Egypt can be a very fulfilling pl
 
 ## FAQs 
 **1. Is Egypt safe for solo female travellers?**
+
  Yes, Egypt is generally safe for solo women, especially in tourist hotspots like Cairo, Luxor, and Aswan. However, some street harassment may occur, particularly in crowded or traditional areas. Staying aware, dressing modestly, using trusted transportation, and following local customs will help you feel more secure. 
+
 **2. What should I wear as a solo woman in Egypt?**
+
  Modest clothing is key—think long trousers, maxi skirts, and tops with sleeves. A light scarf is handy for mosques or conservative neighbourhoods. 
+
 **3. What’s the best way to get around Egypt safely?**
+
  Stick to reliable options like Uber or Careem in big cities. Avoid unlicensed taxis. 
+
 **4. Are there any tips for eating out for travellers?**
+
  Try popular local dishes like koshari and ta’ameya—just be cautious with street food and always drink bottled water. Many restaurants have family sections where solo female diners feel comfortable.
